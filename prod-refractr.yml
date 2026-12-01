@@ -1346,3 +1346,13 @@ refracts:
 - lando.moz.tools/:
   - api.lando.services.mozilla.com
   - lando.services.mozilla.com
+
+# firefox-source-docs.mozilla.org moved to source.firefox.com/docs/
+- dsts:
+  - '^/(.*)': source.firefox.com/docs/$1
+  srcs:
+  - firefox-source-docs.mozilla.org
+  tests:
+  - https://firefox-source-docs.mozilla.org/: https://source.firefox.com/docs/
+  - https://firefox-source-docs.mozilla.org/setup/index.html: https://source.firefox.com/docs/setup/index.html
+  - https://firefox-source-docs.mozilla.org/contributing/: https://source.firefox.com/docs/contributing/

@@ -1319,9 +1319,11 @@ refracts:
     - try.postful.ai
     - trypostful.com
 
-# SREIN-1768
+# SREIN-1768, SREIN-2029
 - soloist.ai/:
     - blog.soloist.ai
+    - support.soloist.ai
+    - www.soloist.ai
   preserve-path: false
 
 # Bug 2067621

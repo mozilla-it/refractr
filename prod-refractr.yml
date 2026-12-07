@@ -1348,3 +1348,21 @@ refracts:
 - lando.moz.tools/:
   - api.lando.services.mozilla.com
   - lando.services.mozilla.com
+
+# The Firefox source docs moved to source.firefox.dev (SREIN-2116)
+- dsts:
+  - '^/(.*)': source.firefox.dev/docs/$1
+  srcs:
+  - firefox-source-docs.mozilla.org
+  tests:
+  - https://firefox-source-docs.mozilla.org/: https://source.firefox.dev/docs/
+  - https://firefox-source-docs.mozilla.org/setup/index.html: https://source.firefox.dev/docs/setup/index.html
+  - https://firefox-source-docs.mozilla.org/contributing/: https://source.firefox.dev/docs/contributing/
+
+- dsts:
+  - '^/(.*)': source.firefox.dev/$1
+  srcs:
+  - source.firefox.com
+  tests:
+  - https://source.firefox.com/: https://source.firefox.dev/
+  - https://source.firefox.com/docs/setup/index.html: https://source.firefox.dev/docs/setup/index.html
